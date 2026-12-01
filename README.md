@@ -40,12 +40,12 @@
 
 <div align="center">
 
-<a href="https://github.com/hmodymac8-droid/PC-Butler"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hmodymac8-droid&repo=PC-Butler&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9&icon_color=FFD700&border_color=30363d" /></a>
-<a href="https://github.com/hmodymac8-droid/yomi-manga-manhwa-reader"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hmodymac8-droid&repo=yomi-manga-manhwa-reader&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9&icon_color=FFD700&border_color=30363d" /></a>
-<a href="https://github.com/hmodymac8-droid/Megabonk-ModHub"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hmodymac8-droid&repo=Megabonk-ModHub&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9&icon_color=FFD700&border_color=30363d" /></a>
-<a href="https://github.com/hmodymac8-droid/Megabonk-QuestTracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hmodymac8-droid&repo=Megabonk-QuestTracker&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9&icon_color=FFD700&border_color=30363d" /></a>
-<a href="https://github.com/hmodymac8-droid/confconv"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hmodymac8-droid&repo=confconv&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9&icon_color=FFD700&border_color=30363d" /></a>
-<a href="https://github.com/hmodymac8-droid/SilenceAutoMute"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hmodymac8-droid&repo=SilenceAutoMute&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9&icon_color=FFD700&border_color=30363d" /></a>
+<a href="https://github.com/hmodymac8-droid/PC-Butler"><img src="https://raw.githubusercontent.com/hmodymac8-droid/hmodymac8-droid/output/card-PC-Butler.svg" alt="PC-Butler" /></a>
+<a href="https://github.com/hmodymac8-droid/yomi-manga-manhwa-reader"><img src="https://raw.githubusercontent.com/hmodymac8-droid/hmodymac8-droid/output/card-yomi-manga-manhwa-reader.svg" alt="yomi-manga-manhwa-reader" /></a>
+<a href="https://github.com/hmodymac8-droid/Megabonk-ModHub"><img src="https://raw.githubusercontent.com/hmodymac8-droid/hmodymac8-droid/output/card-Megabonk-ModHub.svg" alt="Megabonk-ModHub" /></a>
+<a href="https://github.com/hmodymac8-droid/Megabonk-QuestTracker"><img src="https://raw.githubusercontent.com/hmodymac8-droid/hmodymac8-droid/output/card-Megabonk-QuestTracker.svg" alt="Megabonk-QuestTracker" /></a>
+<a href="https://github.com/hmodymac8-droid/confconv"><img src="https://raw.githubusercontent.com/hmodymac8-droid/hmodymac8-droid/output/card-confconv.svg" alt="confconv" /></a>
+<a href="https://github.com/hmodymac8-droid/SilenceAutoMute"><img src="https://raw.githubusercontent.com/hmodymac8-droid/hmodymac8-droid/output/card-SilenceAutoMute.svg" alt="SilenceAutoMute" /></a>
 
 </div>
 
@@ -55,8 +55,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hmodymac8-droid&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9&icon_color=FFD700&border_color=30363d" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hmodymac8-droid&layout=compact&langs_count=8&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9&border_color=30363d" />
+<img src="https://raw.githubusercontent.com/hmodymac8-droid/hmodymac8-droid/output/card-stats.svg" alt="GitHub stats" />
+<img src="https://raw.githubusercontent.com/hmodymac8-droid/hmodymac8-droid/output/card-langs.svg" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=hmodymac8-droid&background=0d1117&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&border=30363d" />
 
