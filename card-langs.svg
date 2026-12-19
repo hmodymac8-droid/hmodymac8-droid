@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="175" viewBox="0 0 340 175" role="img" aria-label="Most Used Languages">
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif}.h{font-size:18px;font-weight:600;fill:#FFD700}.t{font-size:13px;fill:#c9d1d9}.s{font-size:12px;fill:#c9d1d9}.v{font-size:14px;font-weight:700;fill:#c9d1d9}</style>
+<rect x=".5" y=".5" width="339" height="174" rx="4.5" fill="#0d1117" stroke="#30363d"/>
+<text x="25" y="35" class="h">Most Used Languages</text>
+<clipPath id="bar"><rect x="25" y="50" width="290" height="8" rx="4"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="25.00" y="50" width="203.64" height="8" fill="#dea584"/>
+<rect x="228.64" y="50" width="36.25" height="8" fill="#f34b7d"/>
+<rect x="264.89" y="50" width="23.04" height="8" fill="#3178c6"/>
+<rect x="287.93" y="50" width="18.79" height="8" fill="#7355dd"/>
+<rect x="306.72" y="50" width="2.84" height="8" fill="#3572A5"/>
+<rect x="309.56" y="50" width="2.32" height="8" fill="#2379F4"/>
+<rect x="311.88" y="50" width="2.05" height="8" fill="#5686a5"/>
+<rect x="313.93" y="50" width="1.07" height="8" fill="#663399"/>
+</g>
+<circle cx="30" cy="80" r="5" fill="#dea584"/>
+<text x="41" y="84" class="s">Rust 70.22%</text>
+<circle cx="30" cy="103" r="5" fill="#f34b7d"/>
+<text x="41" y="107" class="s">C++ 12.50%</text>
+<circle cx="30" cy="126" r="5" fill="#3178c6"/>
+<text x="41" y="130" class="s">TypeScript 7.94%</text>
+<circle cx="30" cy="149" r="5" fill="#7355dd"/>
+<text x="41" y="153" class="s">C# 6.48%</text>
+<circle cx="180" cy="80" r="5" fill="#3572A5"/>
+<text x="191" y="84" class="s">Python 0.98%</text>
+<circle cx="180" cy="103" r="5" fill="#2379F4"/>
+<text x="191" y="107" class="s">Slint 0.80%</text>
+<circle cx="180" cy="126" r="5" fill="#5686a5"/>
+<text x="191" y="130" class="s">GLSL 0.71%</text>
+<circle cx="180" cy="149" r="5" fill="#663399"/>
+<text x="191" y="153" class="s">CSS 0.37%</text>
+</svg>
