@@ -16,7 +16,7 @@
 
 ---
 
-### 🦇 About me
+###  About me
 
 - 🛠️ I build **Windows apps**, **linux apps**, **game mods** and **command-line tools**
 - 🎮 I make **game mods**, like Mod Hub, Quest Tracker and a one-click installer for **Megabonk**
