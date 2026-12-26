@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="PC-Butler">
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif}.h{font-size:18px;font-weight:600;fill:#FFD700}.t{font-size:13px;fill:#c9d1d9}.s{font-size:12px;fill:#c9d1d9}.v{font-size:14px;font-weight:700;fill:#c9d1d9}</style>
+<rect x=".5" y=".5" width="399" height="139" rx="4.5" fill="#0d1117" stroke="#30363d"/>
+<text x="25" y="33" class="h">PC-Butler</text>
+<text x="25" y="57" class="t">Free utility for Windows and Linux that keeps your PC</text>
+<text x="25" y="75" class="t">tidy: sorts Downloads, finds duplicates, cleans junk,</text>
+<text x="25" y="93" class="t">boosts performance, uninstalls programs, encrypts...</text>
+<circle cx="31" cy="118" r="6" fill="#7355dd"/>
+<text x="43" y="122" class="s">C#</text>
+<path transform="translate(75,110)" fill="#FFD700" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+<text x="96" y="122" class="s">4</text>
+</svg>
