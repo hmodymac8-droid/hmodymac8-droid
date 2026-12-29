@@ -4,7 +4,7 @@
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 <a href="https://github.com/hmodymac8-droid">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Windows+apps+%E2%80%A2+Game+mods+%E2%80%A2+Tools;Building+Megabonk+mods+for+Nexus;Making+PCs+tidy+with+PC-Butler;Reading+manga+with+Yomi+%E8%AA%AD%E3%81%BF;Working+in+the+shadows+%F0%9F%A6%87" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Windows+apps+%E2%80%A2+Game+mods+%E2%80%A2+Tools;Building+Megabonk+mods+for+Nexus;Making+PCs+tidy+with+PC-Butler;Reading+manga+with+Yomi+%E8%AA%AD%E3%81%BF;Working+in+the+shadows" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -79,6 +79,6 @@
 
 <img src="assets/footer_v2.svg" width="100%" alt="Gotham needs clean code"/>
 
-<sub>🦇 "It's not who I am underneath, but what I commit that defines me."</sub>
+<sub>"It's not who I am underneath, but what I commit that defines me."</sub>
 
 </div>
